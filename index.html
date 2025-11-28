@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- utf-8 Türkçe karakterler için ve viewport mobil uyum için -->
+
+    <title>yugati</title>
+    <!-- tarayıcı sekmesinde görünen başlık -->
+
+    <!-- IBM Plex Mono fontu -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@200;300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Vite içinde CSS dosyamız /src klasöründe olacak -->
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg" />
+
+
+
+  <body>
+    <!-- Vite projelerinde genelde tüm içerik #app içine konur -->
+    <div id="app">
+      <header class="site-header">
+        <a href="#hero" class="logo" aria-label="Yugati ana sayfa">
+  <img src="/images/yugati-mono-logo.svg">
+</a>
+
+
+        <nav class="site-nav">
+          <a href="#hero">ana sayfa</a>
+        </nav>
+      </header>
+
+      <main>
+        <section id="hero" class="section hero">
+          <h1>yugati</h1>
+          <!-- h1 en büyük başlık -->
+
+          <p>tasarlanıyor...</p>
+          <!-- p: paragraf ve metinler için -->
+        </section>
+      </main>
+
+<footer class="site-footer">
+  <span>© 2027 — yugati chef ile çalışıyor</span>
+
+  <a href="https://westeren.com.tr"
+     class="chef-link"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Chef sitesi">
+
+    <img src="images/chef-logo.svg" class="chef-logo">
+  </a>
+</footer>
+
+
+    </div>
+
+    <!-- Vite JS giriş dosyası -->
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

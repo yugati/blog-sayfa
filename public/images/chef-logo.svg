@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="670" height="670" viewBox="0 0 670 670">
+  <defs>
+    <style>
+      .cls-1 {
+        font-size: 125px;
+        fill: #fff;
+        font-family: Didot;
+        font-weight: 700;
+      }
+    </style>
+  </defs>
+  <circle id="Elips_1" data-name="Elips 1" cx="335" cy="335" r="282"/>
+  <text id="c_" data-name="c*" class="cls-1" transform="translate(243.874 417.021) scale(3.098)">c*</text>
+</svg>

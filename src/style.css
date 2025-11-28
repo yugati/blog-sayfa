@@ -1,0 +1,126 @@
+/* Genel sıfırlama */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Tüm site */
+html, body {
+  height: 100%;
+}
+
+body {
+  display: flex;               
+  flex-direction: column;      /* üstten alta normal sıra */
+  background: #fff;
+  color: #000;
+  font-family: "IBM Plex Mono", monospace;
+}
+
+/* Uygulama container */
+#app {
+  flex: 1;                     /* footer'ı alta iter */
+  display: flex;
+  flex-direction: column;      /* header → main → footer */
+}
+
+/* ---------------- HEADER ---------------- */
+.site-header {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  display: flex;
+  justify-content: space-between;   /* logo solda - menü sağda */
+  align-items: center;
+
+  padding: 1.5rem 1.5rem;
+  border-bottom: 1px solid #000;
+}
+
+/* Logo */
+.site-logo-image {
+  height: 26px;
+  width: auto;
+  display: block;
+}
+
+/* Sağdaki buton */
+.site-nav a {
+  text-decoration: none;
+  font-weight: 300;
+  color: black;
+  font-size: 0.9rem;
+}
+
+.site-nav a:hover {
+  opacity: 0.6;
+  transition: 0.2s;
+}
+
+/* ---------------- MAIN ---------------- */
+main {
+  flex: 1;                       /* ana alan ayağı uzatsın */
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 4rem 1.5rem;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+.hero p {
+  margin-top: 0.5rem;
+  font-weight: 300;
+  opacity: 0.7;
+}
+
+/* ---------------- FOOTER ---------------- */
+.site-footer {
+  border-top: 1px solid black;
+  padding: 1rem 1.5rem;
+  font-size: 0.85rem;
+  font-weight: 300;
+
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto 0 auto;
+  text-align: center;
+}
+.site-header {
+  height: 128px;
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  max-height: 64px;
+  width: auto;
+}
+
+
+.chef-link {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.chef-logo {
+  height: 20px;        /* Tam kontrol buradan */
+  width: auto;
+  display: block;
+  opacity: 0.75;
+  transition: opacity 0.2s ease;
+}
+
+.chef-link:hover .chef-logo {
+  opacity: 1;
+}
